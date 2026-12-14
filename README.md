@@ -3,7 +3,7 @@
 Python-based tool for processing and visualizing experimental scanning tunneling microscopy (STM), atomic force microscopy (AFM) and spectroscopy data acquired with Nanonis systems.
 
 <p align="center">
-  <img src="AFM_STS_image_nanonis.png" width="800" alt="Combined AFM image and spectroscopy visualization">
+  <img src="AFM_STS_image_nanonis(1).png" width="800" alt="Combined AFM image and spectroscopy visualization">
 </p>
 
 ## Overview
@@ -33,7 +33,7 @@ The tool was developed for experimental research involving atomic-scale characte
 ## Example results
 
 <p align="center">
-  <img src="stm_sts.png" width="800" alt="STM image and spatially resolved spectroscopy">
+  <img src="stm_sts(1).png" width="800" alt="STM image and spatially resolved spectroscopy">
 </p>
 
 The combined visualization connects local spectroscopic measurements with their spatial context, facilitating the interpretation of experimental data.
